@@ -4,18 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Mama Pounce support</title>
-<meta name="description" content="Support for Mama Pounce, a pixel-art swipe puzzle for iPhone.">
+<title>Mama Pounce - kitten rescue puzzle for iPhone</title>
+<meta name="description" content="Mama Pounce is a free pixel-art puzzle game for iPhone. A masked dog steals kittens; swipe pots and fish so that mama gets them back. 40 levels, no ads, works offline.">
+<meta name="apple-itunes-app" content="app-id=6853044327">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mama Pounce">
+<meta property="og:title" content="Mama Pounce - kitten rescue puzzle for iPhone">
+<meta property="og:description" content="A masked dog steals kittens. Swipe pots and fish so that mama gets them back. Free, no ads, 40 levels, works offline.">
+<meta property="og:image" content="https://hakob17.github.io/mama-pounce/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Mama Pounce icon">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-:root { color-scheme: light dark; --bg: #fdf8f1; --fg: #2a2032; --muted: #5d5166; --line: #e3d8c8; --link: #6b2fa0; }
-@media (prefers-color-scheme: dark) { :root { --bg: #14101e; --fg: #f1e9f7; --muted: #b8aac4; --line: #3a3050; --link: #c9a2ff; } }
+:root { color-scheme: light dark; --bg: #fdf8f1; --fg: #2a2032; --muted: #5d5166; --line: #e3d8c8; --link: #6b2fa0; --btn: #6b2fa0; --btn-fg: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #14101e; --fg: #f1e9f7; --muted: #b8aac4; --line: #3a3050; --link: #c9a2ff; --btn: #c9a2ff; --btn-fg: #14101e; } }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
-body { margin: 0; padding: 1.25rem 1rem 3rem; background: var(--bg); color: var(--fg); font: 1.125rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+body { margin: 0; padding: 1rem 1rem 3rem; background: var(--bg); color: var(--fg); font: 1.125rem/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
 main { max-width: 38rem; margin: 0 auto; }
-header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
-header img { width: 72px; height: 72px; border-radius: 16px; flex: none; }
-h1 { font-size: 1.75rem; line-height: 1.2; margin: 0; }
+.hero { text-align: center; }
+.hero img { display: block; margin: 0 auto .5rem; width: 88px; height: 88px; border-radius: 20px; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 0; }
+.hero p { margin: .5rem 0 0; }
+.get { display: block; margin: 1rem auto .75rem; max-width: 22rem; padding: .85rem 1rem; border-radius: 14px; background: var(--btn); color: var(--btn-fg); font-size: 1.25rem; font-weight: 700; line-height: 1.2; text-align: center; text-decoration: none; }
+.get:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+.facts { margin: 0; color: var(--muted); font-size: 1rem; }
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: 1.75rem 0 0; padding: 0; list-style: none; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 10px; border: 1px solid var(--line); }
 h2 { font-size: 1.25rem; margin: 2rem 0 .25rem; }
 p { margin: .5rem 0; }
 a { color: var(--link); }
@@ -24,11 +40,22 @@ footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--line
 </head>
 <body>
 <main>
-<header>
-<img src="icon.png" width="72" height="72" alt="Mama Pounce icon">
-<h1>Mama Pounce support</h1>
+<header class="hero">
+<img src="icon.png" width="88" height="88" alt="Mama Pounce icon">
+<h1>Mama Pounce</h1>
+<p>A masked dog steals kittens. You swipe pots and fish so that mama gets them back.</p>
+<!-- App Store address: the ONLY place it stands. This is the campaign link "web" from App Store Connect; to change it, replace the href below. -->
+<a class="get" href="https://apps.apple.com/app/apple-store/id6853044327?pt=128049789&amp;ct=web&amp;mt=8">Get it free on the App Store</a>
+<p class="facts">Free. No ads. No purchases. 40 levels. Works offline.</p>
 </header>
 
+<ul class="shots">
+<li><img src="shot-1-swipe.png" width="380" height="826" loading="lazy" alt="Mama Pounce screenshot: swipe a pot and it slides along the shelf to bonk the dog"></li>
+<li><img src="shot-2-dog.png" width="380" height="826" loading="lazy" alt="Mama Pounce screenshot: stop the masked dog before he carries off a kitten"></li>
+<li><img src="shot-3-combo.png" width="380" height="826" loading="lazy" alt="Mama Pounce screenshot: one swipe breaks a plank, bonks a dog and feeds a kitten"></li>
+</ul>
+
+<h2>About the game</h2>
 <p>Mama Pounce is a pixel-art swipe puzzle for iPhone. A masked dog with a sack is stealing kittens, and their mother, a ninja cat, wants them back. You swipe pots and fish along the shelves to chase the dogs off and to feed the kittens. There are 40 levels, no timers and unlimited undo.</p>
 
 <h2>Found a bug or a level that cannot be won?</h2>
